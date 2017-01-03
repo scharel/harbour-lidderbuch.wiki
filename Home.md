@@ -13,7 +13,9 @@ Dës App benotzt Liddtexter vun der ACEL (https://acel.lu) mat Hëllef vun der A
 * D'Schrëftgréisst kann vun "Kleng", iwwer "Mëttel" an "Grouss" bis "Ech si voll" agestallt ginn
 
 ## Download
-D'App kann iwwer de Jolla Store erofgeluede ginn. Dofir gëtt en Handy mat SailfishOS gebraucht.
+D'App kann iwwer de Jolla Store erofgeluede ginn.<br />
+Alternativ kennen d'Installatiounsdateien och direkt erofgeluede ginn: [ARMv7](https://cloud.scharel.name/index.php/s/9CI9B6eAmllAt5m/download), [i486](https://cloud.scharel.name/index.php/s/OoN4DgJNE2ybU6q/download)<br />
+A béide Fäll gëtt en Handy mat SailfishOS gebraucht.
 
 ## Hëllef
 Sollten iergend eng Problemer mat der App optauchen, kann entweder am Jolla Store oder hei op GitHub e Kommentar hannerlooss ginn. Verbesserungsvirschléi ginn och gären ugeholl, ob des ëmgesat ginn, hänkt dovun of wei vill Zäit ech kréien ;)
