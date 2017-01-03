@@ -1,6 +1,9 @@
 # ACEL Lidderbuch fir SailfishOS
 
+![Lidderbuch Icon](https://cloud.scharel.name/index.php/s/4cUMAZNzrtj20cM/download)
+
 Dës ass eng App, di divers Liddtexter vun typeschen Studentelidder enthält.
+
 Dës App benotzt Liddtexter vun der ACEL (https://acel.lu) mat Hëllef vun der AcelApi (https://github.com/AcelLuxembourg/AcelApi). D'ACEL ass net den Entwéckler an domadder och net Verantwortlech fir den Ënnerhalt vun der App.
 
 ## Funktionalitéiten
