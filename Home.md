@@ -10,6 +10,7 @@ Dës App benotzt Liddtexter vun der ACEL (https://acel.lu) mat Hëllef vun der A
 * Beim éischten Start vun der App ginn d'Liddertexter iwwer d'AcelApi aus dem Internet gelueden.
 * Duerno sinn d'Texter och offline verfügbar.
 * Op der Startsäit kennen d'Texter nei erofgeluede ginn.
+* D'Schrëftgréisst kann vun "Kleng", iwwer "Mëttel" an "Grouss" bis "Ech si voll" agestallt ginn
 
 ## Download
 D'App kann iwwer de Jolla Store erofgeluede ginn. Dofir gëtt en Handy mat SailfishOS gebraucht.
