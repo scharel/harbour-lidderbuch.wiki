@@ -17,9 +17,13 @@ Dës App benotzt Liddtexter vun der ACEL (https://acel.lu) mat Hëllef vun der A
 * Sichen vun Lidder per Nummer oder Numm.
 * Detail Säit vun de Lidder.
 
+### Versioun 1.2-1 ###
+* Duerch tippen op en Lidder-Text kann eng Zeil no der anerer markéiert ginn vir net an déi falsch Zeil ze rutschen.
+* Den Internet-Link zu engem Lidd kann an d'Tëschenoflag kopéiert ginn.
+
 ## Download
 D'App kann iwwer de Jolla Store erofgeluede ginn.<br />
-Alternativ kennen d'Installatiounsdateien och direkt erofgeluede ginn: [ARMv7](https://cloud.scharel.name/index.php/s/9CI9B6eAmllAt5m/download), [i486](https://cloud.scharel.name/index.php/s/OoN4DgJNE2ybU6q/download)<br />
+Alternativ kennen d'Installatiounsdateien och direkt erofgeluede ginn (Versioun 1.2-1): [ARMv7](https://cloud.scharel.name/s/ohRRb6cdA5SJ9Jf), [i486](https://cloud.scharel.name/s/9L3Pd7yEAGRMhsl)<br />
 A béide Fäll gëtt en Handy mat SailfishOS gebraucht.
 
 ## Hëllef
